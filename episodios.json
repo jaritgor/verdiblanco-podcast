@@ -559,5 +559,16 @@
   "tipo": "audio/mpeg",
   "segundos": 428.4,
   "fecha_pub": "2026-11-28T06:19:36+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-11-28-pizarra",
+  "clave": "2026-11-28-pizarra",
+  "titulo": "📋 La pizarra · Betis 0-1 Rayo Vallecano",
+  "descripcion": "📋 La pizarra del Betis 0-1 Rayo Vallecano (LaLiga · Jornada 14): El Betis cayó 0-1 ante el Rayo Vallecano en la jornada 14. Tuvo más balón y más córners, pero Audero y su falta de puntería lo dejaron sin gol, y De Frutos decidió en el 72.\n\n⏱️ Capítulos\n0:00 El partido\n0:14 Los onces\n0:40 Jugada: Fornals perdona, Lejeune lo evita\n0:53 Jugada: Valles gana el mano a mano\n1:06 Jugada: De Frutos decide en La Cartuja\n1:22 Tres números\n1:35 Las claves\n2:13 Tu pizarra\n\n❓ ¿Habríais hecho el triple cambio en el 63 o habríais esperado más con el partido 0-0?\n\nLas jugadas son una recreación aproximada a partir de los directos y las crónicas de:\n• https://unionrayo.es/camello-perdono-el-0-1-y-lejeune-evito-el-gol-del-betis-en-apenas-un-minuto/\n• https://unionrayo.es/el-rayo-asalta-la-cartuja-y-se-impone-al-betis-con-un-gol-de-de-frutos-0-1/\n• https://www.101tv.es/realbetis/real-betis-rayo-vallecano-laliga-directo-resultado-resumen/\n• https://www.elgoldigital.com/futbol/rayo-vallecano/real-betis-rayo-vallecano-resultado-de-frutos-jornada-14\n• https://www.elmira.es/articulo/futbol/real-betis-rayo-vallecano-batacazo-betis-cartuja/20261128160015631532.html\n• https://www.elpespunte.es/deportes/real-betis-balompie-rayo-vallecano/20261128155950165303.html\n\nPodcast no oficial, sin vínculo con el Real Betis Balompié. Voces y vídeo generados con IA.\n\n#Betis #RealBetis #Podcast #LaPizarra",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-11-28-pizarra/verdiblanco-al-dia-2026-11-28-pizarra.mp3",
+  "bytes": 2366630,
+  "tipo": "audio/mpeg",
+  "segundos": 147.8,
+  "fecha_pub": "2026-11-28T16:28:15+01:00"
  }
 ]
