@@ -570,5 +570,16 @@
   "tipo": "audio/mpeg",
   "segundos": 147.8,
   "fecha_pub": "2026-11-28T16:28:15+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-11-28-noche",
+  "clave": "2026-11-28-noche",
+  "titulo": "Verdiblanco al Día · 28/11/2026, después del partido",
+  "descripcion": "🎙️ Verdiblanco al Día · 28/11/2026, después del partido\n\n- El Rayo gana cero a uno en La Cartuja con un gol de De Frutos en el minuto setenta y dos.\n- Isco protesta por el criterio del árbitro: «Da igual que seas el capitán, no se puede hablar con ellos».\n- Hay polémica por un pisotón a Parrott en el descuento que no se pitó.\n- El Betis sigue cuarto, con veintisiete puntos, a cuatro del Atlético.\n- El martes hay Copa en el campo del Extremadura, a las nueve de la noche.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-11-28-noche/verdiblanco-al-dia-2026-11-28-noche.mp3",
+  "bytes": 8700699,
+  "tipo": "audio/mpeg",
+  "segundos": 543.7,
+  "fecha_pub": "2026-11-28T17:02:32+01:00"
  }
 ]
