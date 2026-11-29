@@ -581,5 +581,16 @@
   "tipo": "audio/mpeg",
   "segundos": 543.7,
   "fecha_pub": "2026-11-28T17:02:32+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-11-29",
+  "clave": "2026-11-29",
+  "titulo": "Verdiblanco al Día · 29/11/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 29/11/2026\n\n- Pellegrini, tras el 0-1 ante el Rayo: autocrítica por la ansiedad y la aceleración del equipo, y un penalti a Parrott que para él estuvo «muy claro».\n- Isco pide que el equipo no se venga abajo y está seguro de que es solo un bache.\n- El Betis sigue cuarto, pero el Atlético ganó en Elche y ya le saca siete puntos.\n- El Extremadura, rival del martes en Copa, ganó 3-1 al Cacereño y cortó una racha de tres derrotas.\n- Curiosidad para el viaje: el Francisco de la Hera se inauguró en 1951 con un partido contra el Betis, que ganó 2-4.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-11-29/verdiblanco-al-dia-2026-11-29.mp3",
+  "bytes": 11291628,
+  "tipo": "audio/mpeg",
+  "segundos": 705.7,
+  "fecha_pub": "2026-11-29T06:28:46+01:00"
  }
 ]
