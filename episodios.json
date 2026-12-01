@@ -625,5 +625,16 @@
   "tipo": "audio/mpeg",
   "segundos": 183.5,
   "fecha_pub": "2026-12-01T23:23:04+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-01-noche",
+  "clave": "2026-12-01-noche",
+  "titulo": "Verdiblanco al Día · 01/12/2026, después del partido",
+  "descripcion": "🎙️ Verdiblanco al Día · 01/12/2026, después del partido\n\n- El Betis gana uno a tres en Almendralejo y pasa a dieciseisavos de la Copa del Rey\n- Nelson Deossa marca su primer gol oficial con el Betis y le da a Junior el que rompe el empate\n- Riquelme abre el marcador y ya lleva cinco goles esta temporada, los mismos que el Cucho y Bartra\n- Pellegrini defiende a los que salieron de inicio: «Aquí no hay unidad B»\n- En cinco días, el Atlético, que llega con tres victorias seguidas",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-01-noche/verdiblanco-al-dia-2026-12-01-noche.mp3",
+  "bytes": 8659739,
+  "tipo": "audio/mpeg",
+  "segundos": 541.2,
+  "fecha_pub": "2026-12-01T23:55:06+01:00"
  }
 ]
