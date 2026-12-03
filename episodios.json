@@ -647,5 +647,16 @@
   "tipo": "audio/mpeg",
   "segundos": 633.0,
   "fecha_pub": "2026-12-02T01:27:56+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-03",
+  "clave": "2026-12-03",
+  "titulo": "Verdiblanco al Día · 03/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 03/12/2026\n\n- Junior Firpo explica su celebración del martes y denuncia los insultos de un sector de la afición: «Estas personas no representan a los miles de béticos»\n- Lo Celso estará de baja hasta principios de 2027 por una distensión en la rodilla izquierda. Se pierde el Metropolitano, el Como y el Racing\n- El Atlético perdió anoche en Barcelona y ahora es tercero. Antes del domingo, debate: ¿Deossa de titular o desde el banquillo?\n- Riquelme ya es el máximo goleador del Betis esta temporada, con seis goles",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-03/verdiblanco-al-dia-2026-12-03.mp3",
+  "bytes": 6325437,
+  "tipo": "audio/mpeg",
+  "segundos": 395.3,
+  "fecha_pub": "2026-12-03T06:22:31+01:00"
  }
 ]
