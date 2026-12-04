@@ -669,5 +669,16 @@
   "tipo": "audio/mpeg",
   "segundos": 411.5,
   "fecha_pub": "2026-12-04T06:20:35+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-03-especial",
+  "clave": "2026-12-03-especial",
+  "titulo": "Especial · Tal día como hoy: Kompany y el adiós: la última noche de Champions (6/12/2005)",
+  "descripcion": "🎙️ Especial · Tal día como hoy\nKompany y el adiós: la última noche de Champions (6/12/2005)\n\n- El 6 de diciembre de 2005, el Betis cerró su primera Champions perdiendo 0-1 ante el Anderlecht en el estadio Manuel Ruiz de Lopera.\n- Marcó Vincent Kompany, un central de diecinueve años que hoy entrena al Bayern, en el minuto 44 y al contragolpe.\n- El Betis ya tenía asegurado el tercer puesto del grupo G y la Copa de la UEFA, tras ganar al Chelsea y empatar en Anfield.\n- Con más tiros y córners, el Betis no marcó; el Anderlecht cortó una racha récord de doce derrotas seguidas en la Champions.\n- Veintiún años después, el Betis de Pellegrini suma doce de quince puntos y recibe al Como el miércoles 9 de diciembre en La Cartuja.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-03-especial/verdiblanco-al-dia-2026-12-03-especial.mp3",
+  "bytes": 16060124,
+  "tipo": "audio/mpeg",
+  "segundos": 1003.7,
+  "fecha_pub": "2026-12-04T15:32:17+01:00"
  }
 ]
