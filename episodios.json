@@ -658,5 +658,16 @@
   "tipo": "audio/mpeg",
   "segundos": 395.3,
   "fecha_pub": "2026-12-03T06:22:31+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-04",
+  "clave": "2026-12-04",
+  "titulo": "Verdiblanco al Día · 04/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 04/12/2026\n\n- El jueves 10 de diciembre hay Junta de accionistas, y el tema principal es el nuevo Villamarín. Según Muchodeporte, costaría unos 230 millones con la financiación incluida.\n- El Atlético recibe el domingo al Betis sin Lookman ni Cristian Romero. El Betis solo tiene la baja de Lo Celso y la de Losada, que se queda fuera por decisión técnica.\n- El dilema de la semana: ¿once de gala en el Metropolitano o guardar piezas para el Como?\n- Doble Como el miércoles: el Juvenil se juega pasar de ronda en la Youth League a la una de la tarde, y por la tarde juega el primer equipo.\n- El Sevilla gana 1-8 en La Palma, pero en Liga sigue quinto, cinco puntos por detrás del Betis.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-04/verdiblanco-al-dia-2026-12-04.mp3",
+  "bytes": 6584990,
+  "tipo": "audio/mpeg",
+  "segundos": 411.5,
+  "fecha_pub": "2026-12-04T06:20:35+01:00"
  }
 ]
