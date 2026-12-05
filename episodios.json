@@ -680,5 +680,16 @@
   "tipo": "audio/mpeg",
   "segundos": 1003.7,
   "fecha_pub": "2026-12-04T15:32:17+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-05",
+  "clave": "2026-12-05",
+  "titulo": "Verdiblanco al Día · 05/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 05/12/2026\n\n- Mañana a las nueve de la noche, Atlético-Betis en el Metropolitano. Si ganamos, nos quedamos a cuatro puntos del tercero.\n- Las previas ponen de nuevo el once de Liga. Riquelme, el máximo goleador, se quedaría en el banquillo, y hay debate.\n- Según EFE, el Atlético recupera a Pubill y Cristian Romero ya entrena con el grupo.\n- En dieciseisavos de Copa nos toca el Zamora, que es de un sobrino de Ruiz de Lopera.\n- Los prebenjamines ganan el derbi uno a dos con un gol de falta en el último minuto.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-05/verdiblanco-al-dia-2026-12-05.mp3",
+  "bytes": 8048265,
+  "tipo": "audio/mpeg",
+  "segundos": 502.9,
+  "fecha_pub": "2026-12-05T06:22:27+01:00"
  }
 ]
