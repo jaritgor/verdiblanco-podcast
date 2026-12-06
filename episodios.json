@@ -702,5 +702,16 @@
   "tipo": "audio/mpeg",
   "segundos": 428.6,
   "fecha_pub": "2026-12-06T08:14:48+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-06-pizarra",
+  "clave": "2026-12-06-pizarra",
+  "titulo": "📋 La pizarra · Atlético de Madrid 5-6 Betis",
+  "descripcion": "📋 La pizarra del Atlético de Madrid 5-6 Betis (LaLiga · Jornada 15): El Betis ganó 5-6 en el Metropolitano en la jornada 15. Remontó un 2-0, se puso 2-4, vio cómo el Atlético le daba la vuelta al 5-4 y lo ganó con goles de Parrott en el 86 y de Abde en el 90+9.\n\n⏱️ Capítulos\n0:00 El partido\n0:19 Los onces\n0:45 Jugada: Pubill abre el marcador\n0:57 Jugada: Giuliano Simeone hace el 2-0\n1:10 Jugada: Isco recorta antes del descanso\n1:22 Jugada: Abde empata con Deossa\n1:35 Jugada: El Cucho pone la remontada\n1:49 Jugada: Deossa marca, Fornals repite asistencia\n2:03 Jugada: Baena recorta para el Atlético\n2:17 Jugada: David empata tras el cambio\n2:30 Jugada: Parrott empata desde el banquillo\n2:45 Jugada: Abde gana en el 99\n2:59 Tres números\n3:22 Las claves\n3:59 Tu pizarra\n\n❓ Con 2-4 en el 55, ¿habríais metido antes un centrocampista más para cerrar el partido?\n\nLas jugadas son una recreación aproximada a partir de los directos y las crónicas de:\n• https://as.com/futbol/primera/atletico-de-madrid-betis-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/\n• https://www.encancha.cl/internacional/2026/12/6/noticia-327914.html\n• https://www.estadiodeportivo.com/futbol/primera-division/atletico-de-madrid-betis-en-directo-el-partido-de-laliga-en-vivo-online-20261206-551983.html\n\nPodcast no oficial, sin vínculo con el Real Betis Balompié. Voces y vídeo generados con IA.\n\n#Betis #RealBetis #Podcast #LaPizarra",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-06-pizarra/verdiblanco-al-dia-2026-12-06-pizarra.mp3",
+  "bytes": 4082353,
+  "tipo": "audio/mpeg",
+  "segundos": 255.1,
+  "fecha_pub": "2026-12-06T23:36:53+01:00"
  }
 ]
