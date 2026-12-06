@@ -691,5 +691,16 @@
   "tipo": "audio/mpeg",
   "segundos": 502.9,
   "fecha_pub": "2026-12-05T06:22:27+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-06",
+  "clave": "2026-12-06",
+  "titulo": "Verdiblanco al Día · 06/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 06/12/2026\n\n- Atlético-Betis, hoy a las nueve de la noche en el Metropolitano: Pellegrini se lleva a 23 jugadores y Ceballos vuelve a estar en la lista.\n- Lo Celso, Losada, Manu González y Morante se quedan fuera. Pellegrini explicó que Manu y Morante juegan con el filial.\n- Pellegrini: «Vamos por el camino correcto, los baches siempre existen». Además, relaciona su continuidad con cuándo se termine el nuevo Villamarín.\n- Para la Copa, el Betis jugará en Zamora el martes 15 a las siete de la tarde, con 900 entradas para la afición bética.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-06/verdiblanco-al-dia-2026-12-06.mp3",
+  "bytes": 6857917,
+  "tipo": "audio/mpeg",
+  "segundos": 428.6,
+  "fecha_pub": "2026-12-06T08:14:48+01:00"
  }
 ]
