@@ -713,5 +713,16 @@
   "tipo": "audio/mpeg",
   "segundos": 255.1,
   "fecha_pub": "2026-12-06T23:36:53+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-06-noche",
+  "clave": "2026-12-06-noche",
+  "titulo": "Verdiblanco al Día · 06/12/2026, después del partido",
+  "descripcion": "🎙️ Verdiblanco al Día · 06/12/2026, después del partido\n\n- El Betis gana seis a cinco en el Metropolitano. Abde marca el último gol en el minuto noventa y nueve, en la última jugada del partido.\n- El Betis remonta dos veces: del cero a dos pasa al cuatro a dos y, con cinco a cuatro en contra, Parrott empata y Abde da la victoria.\n- Pellegrini: «Hace mucho tiempo que no veía un partido de esta categoría».\n- El Betis sigue cuarto con veintisiete puntos y tiene cinco más que el Sevilla. El miércoles juega la Champions contra el Como en La Cartuja.\n- El Betis Féminas gana tres a dos al CD Argual, que llegaba como líder.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-06-noche/verdiblanco-al-dia-2026-12-06-noche.mp3",
+  "bytes": 8573639,
+  "tipo": "audio/mpeg",
+  "segundos": 535.8,
+  "fecha_pub": "2026-12-07T00:03:06+01:00"
  }
 ]
