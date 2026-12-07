@@ -724,5 +724,16 @@
   "tipo": "audio/mpeg",
   "segundos": 535.8,
   "fecha_pub": "2026-12-07T00:03:06+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-07",
+  "clave": "2026-12-07",
+  "titulo": "Verdiblanco al Día · 07/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 07/12/2026\n\n- Con el 5-6 ya en frío, Simeone reconoce que «El desorden nos llevó a cometer errores».\n- Corregimos la tabla: el Betis tiene 30 puntos, es cuarto y está a cuatro del Atlético con un partido menos.\n- El caso del penalti de Bartra: falta sobre Jonathan David, revisión del VAR y lanzamiento repetido.\n- El Como de Cesc Fàbregas llega el miércoles a La Cartuja sin el canterano bético Jesús Rodríguez, que está lesionado.\n- Las cuentas del miércoles: Nico Paz y Douvikas son el peligro, y la clave es cerrar el área cuando vayamos ganando.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-07/verdiblanco-al-dia-2026-12-07.mp3",
+  "bytes": 11059661,
+  "tipo": "audio/mpeg",
+  "segundos": 691.2,
+  "fecha_pub": "2026-12-07T10:11:02+01:00"
  }
 ]
