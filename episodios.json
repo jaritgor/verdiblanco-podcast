@@ -735,5 +735,16 @@
   "tipo": "audio/mpeg",
   "segundos": 691.2,
   "fecha_pub": "2026-12-07T10:11:02+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-08",
+  "clave": "2026-12-08",
+  "titulo": "Verdiblanco al Día · 08/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 08/12/2026\n\n- Betis-Como, mañana a las 18:45 en La Cartuja: Diario de Sevilla prevé seis cambios en el once, con Ceballos y Bernal en el doble pivote.\n- Debate en la delantera: ¿el Cucho o Parrott de nueve ante el Como?\n- El 5-6 del Metropolitano llega a Italia: «Fàbregas, ¿has visto?»\n- El francés François Letexier pitará por primera vez al Betis y al Como.\n- El Sevilla golea 6-1 al Málaga y se queda a cinco puntos del Betis.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-08/verdiblanco-al-dia-2026-12-08.mp3",
+  "bytes": 8080865,
+  "tipo": "audio/mpeg",
+  "segundos": 505.0,
+  "fecha_pub": "2026-12-08T06:23:49+01:00"
  }
 ]
