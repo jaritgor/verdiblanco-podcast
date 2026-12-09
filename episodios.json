@@ -768,5 +768,16 @@
   "tipo": "audio/mpeg",
   "segundos": 116.2,
   "fecha_pub": "2026-12-09T21:11:41+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-09-noche",
+  "clave": "2026-12-09-noche",
+  "titulo": "Verdiblanco al Día · 09/12/2026, después del partido",
+  "descripcion": "🎙️ Verdiblanco al Día · 09/12/2026, después del partido\n\n- El Betis empata a cero con el Como en La Cartuja y por primera vez tiene asegurado jugar las eliminatorias de la Champions.\n- Antony se retira en la segunda parte con un pinchazo en el muslo. Habrá que esperar a las pruebas para saber qué tiene.\n- El VAR le quita la roja a Bernal en el descuento y se queda en amarilla. ¿Amarilla justa o roja que se quedó en nada?\n- Pellegrini quiere «pelear por el top 8 hasta el final», y según El Desmarque su renovación suma apoyos en el vestuario.\n- El Juvenil gana cuatro a uno al Como y pasa de ronda en la Youth League. El sábado llega el Racing a La Cartuja.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-09-noche/verdiblanco-al-dia-2026-12-09-noche.mp3",
+  "bytes": 8703625,
+  "tipo": "audio/mpeg",
+  "segundos": 543.9,
+  "fecha_pub": "2026-12-09T22:03:25+01:00"
  }
 ]
