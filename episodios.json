@@ -757,5 +757,16 @@
   "tipo": "audio/mpeg",
   "segundos": 452.6,
   "fecha_pub": "2026-12-09T06:20:49+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-09-pizarra",
+  "clave": "2026-12-09-pizarra",
+  "titulo": "📋 La pizarra · Betis 0-0 Como",
+  "descripcion": "📋 La pizarra del Betis 0-0 Como (Champions League · Fase de liga, jornada 6): El Betis empató 0-0 con el Como en La Cartuja, en la sexta jornada de la fase de liga de la Champions, y mandó tres balones a la madera. El Como tuvo más el balón, pero apenas inquietó a Vallés, y Antony se retiró lesionado al comienzo de la segunda…\n\n⏱️ Capítulos\n0:00 El partido\n0:13 Los onces\n0:35 Jugada: Robo de Antony, volea de Isco\n0:48 Tres números\n1:11 Las claves\n1:42 Tu pizarra\n\n❓ ¿Habríais aguantado a Ceballos y Parrott en el 61, con el Betis mandando, en lugar de meter a Fornals y Cucho?\n\nLas jugadas son una recreación aproximada a partir de los directos y las crónicas de:\n• https://www.estadiodeportivo.com/futbol/champions-league/betis-como-en-directo-la-jornada-5-de-la-champions-league-20261209-552145.html\n• https://www.flashscore.com.ar/noticias/futbol-champions-league-el-betis-estrella-tres-balones-en-la-madera-pierde-a-antony-y-empata-con-el-como-0-0/bVOdKuVp/\n• https://www.teleprensa.com/deportes/cronica-real-betis-como/202612091947182578219.html\n• https://www.vermouth-deportivo.com.ar/los-palos-no-quisieron-y-betis-empato-0-a-0-con-como/\n\nPodcast no oficial, sin vínculo con el Real Betis Balompié. Voces y vídeo generados con IA.\n\n#Betis #RealBetis #Podcast #LaPizarra",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-09-pizarra/verdiblanco-al-dia-2026-12-09-pizarra.mp3",
+  "bytes": 1859646,
+  "tipo": "audio/mpeg",
+  "segundos": 116.2,
+  "fecha_pub": "2026-12-09T21:11:41+01:00"
  }
 ]
