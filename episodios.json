@@ -746,5 +746,16 @@
   "tipo": "audio/mpeg",
   "segundos": 505.0,
   "fecha_pub": "2026-12-08T06:23:49+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-09",
+  "clave": "2026-12-09",
+  "titulo": "Verdiblanco al Día · 09/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 09/12/2026\n\n- Betis-Como, hoy a las siete menos cuarto de la tarde en La Cartuja: los dos llegan con doce puntos y está en juego entrar entre los ocho primeros de la Champions.\n- Bellerín no entra en la lista por el problema físico que tuvo en el Metropolitano. Entre los veinticuatro citados están los canteranos Morante y Manu González.\n- Pellegrini pide pasar página después del 5-6: «Partido disfrutado, partido olvidado».\n- Fàbregas cree que el Betis «está muy cerca de estar peleando con los tres grandes».\n- Vuelve la lluvia de peluches a La Cartuja.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-09/verdiblanco-al-dia-2026-12-09.mp3",
+  "bytes": 7243693,
+  "tipo": "audio/mpeg",
+  "segundos": 452.6,
+  "fecha_pub": "2026-12-09T06:20:49+01:00"
  }
 ]
