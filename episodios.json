@@ -779,5 +779,16 @@
   "tipo": "audio/mpeg",
   "segundos": 543.9,
   "fecha_pub": "2026-12-09T22:03:25+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-10",
+  "clave": "2026-12-10",
+  "titulo": "Verdiblanco al Día · 10/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 10/12/2026\n\n- Visto en frío, el cero a cero con el Como deja tres balones al palo, entre ellos el intento de gol olímpico de Isco antes del descanso.\n- Pellegrini quita presión al top ocho: «Si vamos al 'playoffs' tampoco sería un problema».\n- Para el Racing, Bellerín es baja por una lesión en la ingle y Antony es duda pendiente de pruebas.\n- El Racing llega sin Pablo Ramón, sancionado, ni Mantilla, lesionado de rodilla, y con Canales de vuelta en Sevilla.\n- Betis-Racing, el sábado a las nueve de la noche en La Cartuja: si ganamos, nos ponemos a un punto del tercero.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-10/verdiblanco-al-dia-2026-12-10.mp3",
+  "bytes": 10946812,
+  "tipo": "audio/mpeg",
+  "segundos": 684.1,
+  "fecha_pub": "2026-12-10T06:29:34+01:00"
  }
 ]
