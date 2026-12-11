@@ -790,5 +790,16 @@
   "tipo": "audio/mpeg",
   "segundos": 684.1,
   "fecha_pub": "2026-12-10T06:29:34+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-11",
+  "clave": "2026-12-11",
+  "titulo": "Verdiblanco al Día · 11/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 11/12/2026\n\n- La Junta de Accionistas aprueba los cuatro puntos del orden del día, y Haro sitúa en septiembre de 2029 la vuelta al nuevo Villamarín.\n- Antony, Natan, Fornals y Ceballos son baja contra el Racing por problemas musculares. Bellerín y Lo Celso siguen fuera.\n- El Racing llega a La Cartuja después de dos derrotas seguidas. Solo ha ganado dos de sus treinta y ocho visitas al Betis.\n- Debate: ¿esperar a 2029 por el estadio que se presentó o recortar el proyecto para volver antes a Heliópolis?\n- Betis-Racing, mañana sábado a las nueve de la noche en La Cartuja. Si ganamos, nos ponemos a un punto del tercero.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-11/verdiblanco-al-dia-2026-12-11.mp3",
+  "bytes": 7901561,
+  "tipo": "audio/mpeg",
+  "segundos": 493.8,
+  "fecha_pub": "2026-12-11T06:22:57+01:00"
  }
 ]
