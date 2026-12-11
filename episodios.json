@@ -801,5 +801,16 @@
   "tipo": "audio/mpeg",
   "segundos": 493.8,
   "fecha_pub": "2026-12-11T06:22:57+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-10-especial",
+  "clave": "2026-12-10-especial",
+  "titulo": "Especial · Vidas verdiblancas: Joaquín: el chiquillo de El Puerto que lo jugó todo",
+  "descripcion": "🎙️ Especial · Vidas verdiblancas\nJoaquín: el chiquillo de El Puerto que lo jugó todo\n\n- Nuevo especial de «Vidas verdiblancas» dedicado a Joaquín, el jugador con más partidos oficiales del Betis: 528 en dos etapas.\n- De niño, en El Puerto, se apuntó a la escuela taurina. Debutó con el Betis en Segunda en 2000 y falló ante Corea en 2002.\n- Ganó la Copa de 2005, Lopera lo cedió al Albacete y acabó traspasado al Valencia por unos 25 millones.\n- Volvió en 2015 y, en 2022, levantó la Copa como capitán con casi 41 años. Se retiró en 2023 igualando los 622 partidos de Zubizarreta en Primera.\n- Hoy es accionista del Betis, consejero desde noviembre de 2025, presentador en Antena 3 y empresario.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-10-especial/verdiblanco-al-dia-2026-12-10-especial.mp3",
+  "bytes": 17030625,
+  "tipo": "audio/mpeg",
+  "segundos": 1064.3,
+  "fecha_pub": "2026-12-11T15:32:33+01:00"
  }
 ]
