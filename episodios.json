@@ -823,5 +823,16 @@
   "tipo": "audio/mpeg",
   "segundos": 441.6,
   "fecha_pub": "2026-12-12T06:24:49+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-12-pizarra",
+  "clave": "2026-12-12-pizarra",
+  "titulo": "📋 La pizarra · Betis 1-1 Racing de Santander",
+  "descripcion": "📋 La pizarra del Betis 1-1 Racing de Santander (LaLiga · Jornada 16): Contra el Racing, el Betis tuvo el balón y las ocasiones, pero un error en la salida lo pagó con el 0-1 de Zabiri en el 30. Isco empató en el 66 y Agirrezabala paró todo lo demás.\n\n⏱️ Capítulos\n0:00 El partido\n0:15 Los onces\n0:39 goles\n0:50 Jugada: Pérdida en la salida, gol de Zabiri\n1:06 Jugada: Deossa de lejos, el Cucho perdona\n1:20 Jugada: De Fran a Ruibal, gol de Isco\n1:36 Tres números\n1:56 Las claves\n2:37 Tu pizarra\n\n❓ ¿Habríais metido a Ruibal y Bellerín al descanso en vez de esperar al 60?\n\nLas jugadas son una recreación aproximada a partir de los directos y las crónicas de:\n• https://www.elpespunte.es/deportes/real-betis-racing-santander/20261212225724168202.html\n• https://www.estadiodeportivo.com/futbol/primera-division/betis-racing-en-directo-el-partido-de-hoy-de-laliga-ea-sports-en-vivo-online-20261212-552309.html\n• https://www.flashscore.com.ar/noticias/futbol-laliga-real-betis-racing-santander-cronica-isco-zabiri/nTd3gn5c/\n• https://www.vavel.com/es/futbol/2026/12/12/betis/1283588-el-betis-perdona-y-no-pasa-del-empate-en-casa-ante-el-racing.html\n• https://www.vermouth-deportivo.com.ar/betis-salvo-la-ropa-y-le-empato-a-racing-de-santander-en-la-cartuja/\n\nPodcast no oficial, sin vínculo con el Real Betis Balompié. Voces y vídeo generados con IA.\n\n#Betis #RealBetis #Podcast #LaPizarra",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-12-pizarra/verdiblanco-al-dia-2026-12-12-pizarra.mp3",
+  "bytes": 2726493,
+  "tipo": "audio/mpeg",
+  "segundos": 170.3,
+  "fecha_pub": "2026-12-12T23:28:58+01:00"
  }
 ]
