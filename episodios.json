@@ -812,5 +812,16 @@
   "tipo": "audio/mpeg",
   "segundos": 1064.3,
   "fecha_pub": "2026-12-11T15:32:33+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-12",
+  "clave": "2026-12-12",
+  "titulo": "Verdiblanco al Día · 12/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 12/12/2026\n\n- Betis-Racing, hoy a las nueve de la noche en La Cartuja: Pellegrini convoca a 22 jugadores, Bellerín vuelve y las bajas se quedan en cinco.\n- Según EFE, el once probable lleva a Morante, canterano, en la banda y a Roca y Deossa en el centro del campo.\n- Pellegrini, sobre su renovación: «El primero de enero tengo libertad para desarrollar lo que yo creo que es mejor para mi futuro».\n- Canales vuelve a casa con el Racing, después de 164 partidos de Liga con el Betis, y ha avisado de que no celebrará si marca.\n- Rubén de la Bandera se presenta hoy ante la afición bética.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-12/verdiblanco-al-dia-2026-12-12.mp3",
+  "bytes": 7067314,
+  "tipo": "audio/mpeg",
+  "segundos": 441.6,
+  "fecha_pub": "2026-12-12T06:24:49+01:00"
  }
 ]
