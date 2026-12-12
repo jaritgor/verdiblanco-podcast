@@ -834,5 +834,16 @@
   "tipo": "audio/mpeg",
   "segundos": 170.3,
   "fecha_pub": "2026-12-12T23:28:58+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-12-noche",
+  "clave": "2026-12-12-noche",
+  "titulo": "Verdiblanco al Día · 12/12/2026, después del partido",
+  "descripcion": "🎙️ Verdiblanco al Día · 12/12/2026, después del partido\n\n- El Betis empata uno a uno con el Racing en La Cartuja. Zabiri marcó a la media hora e Isco empató en la segunda parte con un pase de Ruibal.\n- El Betis tiró veintitrés veces y solo seis fueron a puerta. Isco lo resumió así: «Parece que gastamos la puntería el día del Metropolitano».\n- Isco jugaba su partido cien con el Betis y es ya el segundo máximo goleador de la etapa de Pellegrini.\n- Valentín Gómez se cayó en el hotel de concentración y fue la sexta baja.\n- El Betis sigue cuarto con treinta y uno, a tres puntos del Atlético. El martes juega la Copa en Zamora a las siete de la tarde.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-12-noche/verdiblanco-al-dia-2026-12-12-noche.mp3",
+  "bytes": 8793904,
+  "tipo": "audio/mpeg",
+  "segundos": 549.6,
+  "fecha_pub": "2026-12-13T00:03:49+01:00"
  }
 ]
