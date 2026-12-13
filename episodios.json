@@ -845,5 +845,16 @@
   "tipo": "audio/mpeg",
   "segundos": 549.6,
   "fecha_pub": "2026-12-13T00:03:49+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-13",
+  "clave": "2026-12-13",
+  "titulo": "Verdiblanco al Día · 13/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 13/12/2026\n\n- Riquelme se va cambiado entre pitos. Pellegrini responde que «si la gente protesta es que algo no está haciendo bien», aunque dice que le tiene confianza.\n- Pellegrini, en frío, sobre el 1-1 con el Racing: «Dejar dos puntos perdidos en casa no es un buen resultado». Faltó acierto arriba.\n- El Betis terminará 2026 en puestos de Champions. Según El Desmarque, ya es matemático.\n- La enfermería sigue llena antes de ir a Zamora: Antony, Ceballos y Lo Celso no vuelven hasta 2027, y lo de Valentín Gómez está en el aire.\n- Copa en el Ruta de la Plata el martes a las siete de la tarde. Óscar Cano, el entrenador del Zamora, entrenó a nuestro filial, y el dueño del club es sobrino de Lopera.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-13/verdiblanco-al-dia-2026-12-13.mp3",
+  "bytes": 10865727,
+  "tipo": "audio/mpeg",
+  "segundos": 679.0,
+  "fecha_pub": "2026-12-13T09:49:55+01:00"
  }
 ]
