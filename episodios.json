@@ -856,5 +856,16 @@
   "tipo": "audio/mpeg",
   "segundos": 679.0,
   "fecha_pub": "2026-12-13T09:49:55+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-14",
+  "clave": "2026-12-14",
+  "titulo": "Verdiblanco al Día · 14/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 14/12/2026\n\n- El Betis viaja a Zamora para jugar los dieciseisavos de Copa con seis bajas y casi sin tiempo para entrenar. Según ABC de Sevilla, Natan podría entrar en la lista.\n- Lo de Valentín Gómez sigue sin parte oficial. Antony, Ceballos y Lo Celso no vuelven hasta 2027.\n- El Zamora llega con tres partidos seguidos sin encajar un gol.\n- «El caso Isco»: ¿titular en Zamora o guardado para San Mamés?\n- Fin de semana redondo en casa: el filial le ganó cuatro a uno al Puente Genil y el femenino ganó en Getafe.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-14/verdiblanco-al-dia-2026-12-14.mp3",
+  "bytes": 7616931,
+  "tipo": "audio/mpeg",
+  "segundos": 476.0,
+  "fecha_pub": "2026-12-14T06:23:59+01:00"
  }
 ]
