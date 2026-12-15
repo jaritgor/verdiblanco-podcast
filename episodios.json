@@ -889,5 +889,16 @@
   "tipo": "audio/mpeg",
   "segundos": 187.3,
   "fecha_pub": "2026-12-15T21:21:01+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-15-noche",
+  "clave": "2026-12-15-noche",
+  "titulo": "Verdiblanco al Día · 15/12/2026, después del partido",
+  "descripcion": "🎙️ Verdiblanco al Día · 15/12/2026, después del partido\n\n- El Betis gana cero a tres en Zamora y pasa a octavos de la Copa del Rey, con goles de Fidalgo, Ruibal e Iker Losada.\n- Manu González, portero canterano de diecinueve años, debuta en partido oficial sin encajar. Pellegrini dice de él que «tiene un gran futuro».\n- Losada marca tres minutos después de salir, en su vuelta tras casi dos años sin jugar un partido oficial con el Betis.\n- La Comisión Antiviolencia propone multar al Betis con ciento cincuenta mil euros y cerrar La Cartuja un mes por lo que pasó antes del derbi. Aún no es firme.\n- En seis días, el Athletic en Bilbao. En Liga seguimos cuartos, con cinco puntos más que el vecino.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-15-noche/verdiblanco-al-dia-2026-12-15-noche.mp3",
+  "bytes": 8394335,
+  "tipo": "audio/mpeg",
+  "segundos": 524.6,
+  "fecha_pub": "2026-12-15T22:20:23+01:00"
  }
 ]
