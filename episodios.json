@@ -878,5 +878,16 @@
   "tipo": "audio/mpeg",
   "segundos": 440.4,
   "fecha_pub": "2026-12-15T06:24:16+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-15-pizarra",
+  "clave": "2026-12-15-pizarra",
+  "titulo": "📋 La pizarra · Zamora 0-3 Betis",
+  "descripcion": "📋 La pizarra del Zamora 0-3 Betis (Copa del Rey · Dieciseisavos de final): El Betis gana 0-3 en el Ruta de la Plata y pasa a octavos de la Copa del Rey. Sin ser brillante ante un Zamora valiente, le bastó su pegada: Fidalgo, Ruibal y Losada.\n\n⏱️ Capítulos\n0:00 El partido\n0:16 Los onces\n0:43 goles\n0:58 Jugada: Fidalgo culmina el córner\n1:29 Jugada: Pase filtrado del Cucho, gol de Losada\n1:48 Tres números\n2:13 Las claves\n2:51 Tu pizarra\n\n❓ Con Bernal amonestado en el 55 y el Zamora apretando, ¿habríais metido antes a Isco o a Marc Roca?\n\nLas jugadas son una recreación aproximada a partir de los directos y las crónicas de:\n• https://www.101tv.es/realbetis/zamora-real-betis-copa-del-rey-directo-resultado-resumen/\n• https://www.burgosconecta.es/deportes/futbol/directos/copa-del-rey/2026-2027/zamora-real-betis-balompie-1438-239-5-5-sd.html\n• https://www.elpespunte.es/deportes/zamora-cf-3-real-betis-real-betis-supera-niebla-zamora-apunta-otra-ronda/20261215205532168794.html\n• https://www.estadiodeportivo.com/futbol/copa-del-rey/zamora-betis-en-directo-el-partido-de-la-copa-del-rey-en-vivo-online-20261215-552427.html\n• https://www.latercera.com/el-deportivo/noticia/ni-el-tiempo-nubla-al-betis-el-equipo-de-manuel-pellegrini-golea-al-modesto-zamora-y-avanza-a-octavos-de-la-copa-del-rey/\n• https://www.vavel.com/es/futbol/2026/12/15/1283898-zamora-vs-betis-en-vivo-y-en-directo-resultado-goles-y-minuto-a-minuto-en-copa-del-rey.html\n\nPodcast no oficial, sin vínculo con el Real Betis Balompié. Voces y vídeo generados con IA.\n\n#Betis #RealBetis #Podcast #LaPizarra",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-15-pizarra/verdiblanco-al-dia-2026-12-15-pizarra.mp3",
+  "bytes": 2997749,
+  "tipo": "audio/mpeg",
+  "segundos": 187.3,
+  "fecha_pub": "2026-12-15T21:21:01+01:00"
  }
 ]
