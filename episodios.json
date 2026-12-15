@@ -867,5 +867,16 @@
   "tipo": "audio/mpeg",
   "segundos": 476.0,
   "fecha_pub": "2026-12-14T06:23:59+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-15",
+  "clave": "2026-12-15",
+  "titulo": "Verdiblanco al Día · 15/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 15/12/2026\n\n- Natan vuelve a la lista de veintidós para la Copa en Zamora, con los canteranos Manu González y Morante. Fornals, Valentín Gómez, Antony, Ceballos y Lo Celso se quedan fuera.\n- Se apunta a un once con muchas rotaciones: Conde en la portería, Parrott de nueve y Morante en la banda. Isco, Abde y el Cucho, al banquillo.\n- Pellegrini avisa de que no se pueden confiar contra el Zamora, y a Riquelme lo respalda en público.\n- Es la primera vez en la historia que el Betis juega contra el Zamora. Hay previsión de niebla y unos tres grados en el Ruta de la Plata.\n- Dieciseisavos de Copa hoy a las siete de la tarde, a partido único. Arbitra Mateo Busquets.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-15/verdiblanco-al-dia-2026-12-15.mp3",
+  "bytes": 7047252,
+  "tipo": "audio/mpeg",
+  "segundos": 440.4,
+  "fecha_pub": "2026-12-15T06:24:16+01:00"
  }
 ]
