@@ -900,5 +900,16 @@
   "tipo": "audio/mpeg",
   "segundos": 524.6,
   "fecha_pub": "2026-12-15T22:20:23+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-16",
+  "clave": "2026-12-16",
+  "titulo": "Verdiblanco al Día · 16/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 16/12/2026\n\n- Repaso con calma del cero a tres en Zamora: el Betis tuvo pegada y sacó gol de la pelota parada, pero sufrió con la presión rival en la salida de balón.\n- Fidalgo, después de su primer gol de la temporada: «Lo único que depende de nosotros es ser profesionales al 100%».\n- El Athletic confirma una lesión moderada de Yeray y mañana juega la Copa en Granada, cuatro días antes de recibir al Betis.\n- La última victoria del Betis contra el Athletic fue en febrero de 2024. San Mamés cierra el año de Liga.\n- El Sevilla pasa en Cartagena por penaltis. García Plaza teme que Peque tenga algo serio.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-16/verdiblanco-al-dia-2026-12-16.mp3",
+  "bytes": 9879762,
+  "tipo": "audio/mpeg",
+  "segundos": 617.4,
+  "fecha_pub": "2026-12-16T06:26:44+01:00"
  }
 ]
