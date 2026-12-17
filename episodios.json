@@ -911,5 +911,16 @@
   "tipo": "audio/mpeg",
   "segundos": 617.4,
   "fecha_pub": "2026-12-16T06:26:44+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-17",
+  "clave": "2026-12-17",
+  "titulo": "Verdiblanco al Día · 17/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 17/12/2026\n\n- El alcalde de Sevilla, José Luis Sanz, ve posible que el Sevilla juegue en La Cartuja durante las obras de su estadio, pero nunca el mismo día que el Betis.\n- Aitor Ruibal oyó insultos homófobos desde un sector de la grada en Zamora y respondió con la celebración de su gol.\n- El Athletic juega hoy la Copa en Granada y tendrá dos días menos de descanso que el Betis antes del lunes.\n- El Sevilla confirma que Peque Fernández se ha roto el ligamento cruzado anterior. El sábado se juega el derbi de filiales.\n- La visita al Espanyol ya tiene hora: a las cuatro y cuarto de la tarde.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-17/verdiblanco-al-dia-2026-12-17.mp3",
+  "bytes": 6138609,
+  "tipo": "audio/mpeg",
+  "segundos": 383.6,
+  "fecha_pub": "2026-12-17T06:21:28+01:00"
  }
 ]
