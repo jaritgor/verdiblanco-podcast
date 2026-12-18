@@ -922,5 +922,16 @@
   "tipo": "audio/mpeg",
   "segundos": 383.6,
   "fecha_pub": "2026-12-17T06:21:28+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-18",
+  "clave": "2026-12-18",
+  "titulo": "Verdiblanco al Día · 18/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 18/12/2026\n\n- Hoy a la una se sortean los octavos de la Copa del Rey. El derbi tiene algo más de un trece por ciento de opciones, las mismas que el Valencia, el Depor, el Alavés o el Athletic.\n- El cruce está previsto para el jueves siete de enero, a partido único y ya con VAR.\n- El Betis recoge el Premio Extraordinario de Energía 2026 del Gobierno por Forever Green.\n- El Athletic gana seis a cero en Granada antes de recibirnos el lunes en San Mamés. Junior Firpo y Natan entrenan con el grupo y Fornals apunta a baja.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-18/verdiblanco-al-dia-2026-12-18.mp3",
+  "bytes": 6401506,
+  "tipo": "audio/mpeg",
+  "segundos": 400.0,
+  "fecha_pub": "2026-12-18T06:18:14+01:00"
  }
 ]
