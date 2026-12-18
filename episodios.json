@@ -933,5 +933,16 @@
   "tipo": "audio/mpeg",
   "segundos": 367.6,
   "fecha_pub": "2026-12-18T06:18:14+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-17-especial",
+  "clave": "2026-12-17-especial",
+  "titulo": "Especial · El expediente: La Liga de 1935 en números: ¿cómo de bueno era aquel Betis?",
+  "descripcion": "🎙️ Especial · El expediente\nLa Liga de 1935 en números: ¿cómo de bueno era aquel Betis?\n\n- El Betis ganó la Liga 1934-35 con 34 puntos, un punto más que el Madrid, y sigue siendo su única Liga.\n- En una Liga de 4,1 goles por partido, solo encajó 19: Urquiaga fue el portero menos goleado.\n- Invicto en el Patronato Obrero y líder desde diciembre, ganó el primer derbi en Primera por 0-3 en Nervión.\n- Le bastaba empatar en la última jornada y ganó 0-5 en Santander, con Patrick O'Connell, Don Patricio, en el banquillo.\n- Comparado con los mejores Betis modernos, el del 35 dominó más su Liga; el de Pellegrini destaca en regularidad y Europa.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-17-especial/verdiblanco-al-dia-2026-12-17-especial.mp3",
+  "bytes": 15497552,
+  "tipo": "audio/mpeg",
+  "segundos": 968.5,
+  "fecha_pub": "2026-12-18T15:33:09+01:00"
  }
 ]
