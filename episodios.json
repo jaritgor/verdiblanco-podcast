@@ -944,5 +944,16 @@
   "tipo": "audio/mpeg",
   "segundos": 968.5,
   "fecha_pub": "2026-12-18T15:33:09+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-19",
+  "clave": "2026-12-19",
+  "titulo": "Verdiblanco al Día · 19/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 19/12/2026\n\n- El Castellón, líder de Segunda, será el rival del Betis en los octavos de la Copa del Rey: a partido único en Castalia, la primera semana de enero.\n- No hay derbi en Copa: al Sevilla le ha tocado el Tenerife.\n- Fornals se suma a las bajas para San Mamés: Pellegrini no contará con cinco jugadores el lunes.\n- Athletic-Betis, el lunes a las nueve de la noche: si ganamos, nos quedamos a un punto del Atlético.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-19/verdiblanco-al-dia-2026-12-19.mp3",
+  "bytes": 6287404,
+  "tipo": "audio/mpeg",
+  "segundos": 392.9,
+  "fecha_pub": "2026-12-19T06:21:36+01:00"
  }
 ]
