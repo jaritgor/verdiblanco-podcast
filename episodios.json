@@ -955,5 +955,16 @@
   "tipo": "audio/mpeg",
   "segundos": 392.9,
   "fecha_pub": "2026-12-19T06:21:36+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-20",
+  "clave": "2026-12-20",
+  "titulo": "Verdiblanco al Día · 20/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 20/12/2026\n\n- El Betis Deportivo gana tres a cero al Sevilla Atlético en el derbi de filiales, y Manu González vuelve a dejar la portería a cero.\n- San Mamés, mañana a las nueve de la noche: la convocatoria aún no ha salido y el parte sigue con cinco bajas, Fornals entre ellas.\n- La Fiscalía de São Paulo denuncia a Antony por presunta violencia contra su expareja.\n- El Athletic de Terzic llega con cinco partidos sin perder y vuelve a jugar en su campo después de quince días.\n- Los octavos de Copa ya tienen fecha: miércoles seis de enero, en Castalia.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-20/verdiblanco-al-dia-2026-12-20.mp3",
+  "bytes": 8044504,
+  "tipo": "audio/mpeg",
+  "segundos": 502.7,
+  "fecha_pub": "2026-12-20T06:24:10+01:00"
  }
 ]
