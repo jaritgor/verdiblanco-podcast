@@ -966,5 +966,16 @@
   "tipo": "audio/mpeg",
   "segundos": 502.7,
   "fecha_pub": "2026-12-20T06:24:10+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-21",
+  "clave": "2026-12-21",
+  "titulo": "Verdiblanco al Día · 21/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 21/12/2026\n\n- Pellegrini convoca a veintidós para San Mamés: vuelve Junior Firpo y no se recupera ninguno de los cinco lesionados, Fornals incluido.\n- Las previas apuntan a Ruibal en la derecha y a Marc Roca y Deossa en el centro del campo, sin Fornals, Ceballos ni Lo Celso.\n- El Athletic recupera a Unai Simón, Laporte, Ruiz de Galarreta, Berenguer y Sancet, y Terzić dice que el Betis es «un equipo difícil de presionar».\n- Pellegrini sobre su renovación: tendrá «un plazo limitado» y en enero se verá, «para bien o para mal».\n- Athletic-Betis, esta noche a las nueve en San Mamés: último partido de Liga de 2026.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-21/verdiblanco-al-dia-2026-12-21.mp3",
+  "bytes": 6775162,
+  "tipo": "audio/mpeg",
+  "segundos": 423.4,
+  "fecha_pub": "2026-12-21T06:22:50+01:00"
  }
 ]
