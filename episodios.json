@@ -977,5 +977,16 @@
   "tipo": "audio/mpeg",
   "segundos": 423.4,
   "fecha_pub": "2026-12-21T06:22:50+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-21-noche",
+  "clave": "2026-12-21-noche",
+  "titulo": "Verdiblanco al Día · 21/12/2026, después del partido",
+  "descripcion": "🎙️ Verdiblanco al Día · 21/12/2026, después del partido\n\n- El Betis pierde 2-1 en San Mamés. Iba ganando con un gol de Deossa y jugó toda la segunda parte con un hombre más, pero el Athletic remontó.\n- A Iñaki Williams lo expulsaron en el minuto 44 tras revisar la jugada en el VAR. Robert Navarro y Nico Williams, este de falta y con un toque en la barrera, le dieron la vuelta al partido.\n- Pellegrini habla de exceso de confianza. Bartra dice que «no nos podemos permitir esta segunda parte, hay que espabilar».\n- Bellerín se retiró lesionado y el club todavía no ha dicho qué tiene.\n- Seguimos cuartos y el vecino está a dos puntos. El Alavés llega el 4 de enero, a las nueve de la noche, en La Cartuja.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-21-noche/verdiblanco-al-dia-2026-12-21-noche.mp3",
+  "bytes": 8751273,
+  "tipo": "audio/mpeg",
+  "segundos": 546.9,
+  "fecha_pub": "2026-12-22T00:13:30+01:00"
  }
 ]
