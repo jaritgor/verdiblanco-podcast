@@ -988,5 +988,16 @@
   "tipo": "audio/mpeg",
   "segundos": 546.9,
   "fecha_pub": "2026-12-22T00:13:30+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-22",
+  "clave": "2026-12-22",
+  "titulo": "Verdiblanco al Día · 22/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 22/12/2026\n\n- El vestuario hace autocrítica tras perder dos a uno en San Mamés: «Estamos fastidiados, hay que hacer autocrítica».\n- Bartra, sin rodeos: «No nos podemos permitir esta segunda parte».\n- La afición sigue enfadada y discute si la culpa es de Pellegrini o de los jugadores.\n- El Betis pasa la Navidad cuarto, con el vecino a dos puntos. El Alavés llega el 4 de enero a La Cartuja.\n- Octavos de Copa en Castalia el día de Reyes, a la misma hora que el Sevilla en Tenerife.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-22/verdiblanco-al-dia-2026-12-22.mp3",
+  "bytes": 9438398,
+  "tipo": "audio/mpeg",
+  "segundos": 589.8,
+  "fecha_pub": "2026-12-22T06:23:02+01:00"
  }
 ]
