@@ -999,5 +999,16 @@
   "tipo": "audio/mpeg",
   "segundos": 589.8,
   "fecha_pub": "2026-12-22T06:23:02+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-23",
+  "clave": "2026-12-23",
+  "titulo": "Verdiblanco al Día · 23/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 23/12/2026\n\n- La Federación fija los octavos de Copa ante el Castellón para el jueves 7 de enero a las siete de la tarde en Castalia, no el día de Reyes.\n- El Valencia pide a Riquelme cedido con opción de compra y, según Diario de Sevilla, el Betis rechaza la cesión.\n- El Athletic confirma que Beñat Prados se ha roto el ligamento cruzado de la rodilla derecha, y el Betis le desea una pronta recuperación.\n- Enero llega sin respiro: Alavés, Castellón y Espanyol en una semana.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-23/verdiblanco-al-dia-2026-12-23.mp3",
+  "bytes": 5079084,
+  "tipo": "audio/mpeg",
+  "segundos": 317.4,
+  "fecha_pub": "2026-12-23T06:20:42+01:00"
  }
 ]
