@@ -1010,5 +1010,16 @@
   "tipo": "audio/mpeg",
   "segundos": 317.4,
   "fecha_pub": "2026-12-23T06:20:42+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-24",
+  "clave": "2026-12-24",
+  "titulo": "Verdiblanco al Día · 24/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 24/12/2026\n\n- El Betis mantiene su plan: no se sentará a hablar de la renovación de Pellegrini hasta febrero, aunque el técnico apuntaba a enero.\n- Isco, entre los cinco candidatos a mejor jugador de diciembre en LaLiga.\n- La cantera cierra el año a lo grande: victoria del juvenil en su último partido en casa y diez goles del cadete A.\n- Corrección: los octavos de Copa ante el Castellón son el jueves 7 de enero a las siete de la tarde en Castalia, no el día de Reyes.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-24/verdiblanco-al-dia-2026-12-24.mp3",
+  "bytes": 4988386,
+  "tipo": "audio/mpeg",
+  "segundos": 311.7,
+  "fecha_pub": "2026-12-24T06:20:25+01:00"
  }
 ]
