@@ -1021,5 +1021,16 @@
   "tipo": "audio/mpeg",
   "segundos": 311.7,
   "fecha_pub": "2026-12-24T06:20:25+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-25",
+  "clave": "2026-12-25",
+  "titulo": "Verdiblanco al Día · 25/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 25/12/2026\n\n- El Liverpool quiere llevarse a Manu Fajardo para su dirección técnica. Se habla de que se iría después del mercado de enero, y el club no ha dicho nada oficial.\n- Con el banquillo sin renovar hasta febrero, el posible relevo en la dirección deportiva le añade dudas a nuestro enero.\n- Estadio Deportivo cuenta que el Betis sigue a Jaka Zrnec como alternativa a medio plazo para la portería. No hay nada cerrado.\n- El Sevilla presume de ataque coral: ya han marcado dieciocho jugadores distintos.\n- Rubén Castro junior marca goles en la cantera, y el club felicita la Navidad con su «bendita locura».",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-25/verdiblanco-al-dia-2026-12-25.mp3",
+  "bytes": 4562904,
+  "tipo": "audio/mpeg",
+  "segundos": 285.1,
+  "fecha_pub": "2026-12-25T06:21:10+01:00"
  }
 ]
