@@ -1032,5 +1032,16 @@
   "tipo": "audio/mpeg",
   "segundos": 285.1,
   "fecha_pub": "2026-12-25T06:21:10+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-24-especial",
+  "clave": "2026-12-24-especial",
+  "titulo": "Especial · La Sevilla bética: El Betis y la Navidad: derbis de Año Nuevo y la visita de Zamora",
+  "descripcion": "🎙️ Especial · La Sevilla bética\nEl Betis y la Navidad: derbis de Año Nuevo y la visita de Zamora\n\n- El nombre Real Betis Balompié se aprobó el 23 de diciembre de 1914 y se estrenó el 27, con derrota 1-3 ante el Recreativo.\n- En la primera Copa de Andalucía, el Betis empató 2-2 con el Sevilla el 1 de enero de 1916 y perdió 5-0 el desempate.\n- El Español de Zamora ganó 1-5 y 0-1 en el Patronato en enero de 1925; según Manquepierda, Zamora entregó flores al capitán Castañeda.\n- En su primera temporada en Primera, el Betis ganó 2-1 al Barcelona el día de Navidad de 1932, y en 1935 venció 1-0 al Sevilla.\n- En los años cuarenta destacaban los derbis de la Cabalgata; del Patronato solo queda el antiguo Frontón Betis, con una placa del centenario.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-24-especial/verdiblanco-al-dia-2026-12-24-especial.mp3",
+  "bytes": 16000357,
+  "tipo": "audio/mpeg",
+  "segundos": 1000.0,
+  "fecha_pub": "2026-12-25T15:33:17+01:00"
  }
 ]
