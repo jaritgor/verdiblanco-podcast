@@ -1043,5 +1043,16 @@
   "tipo": "audio/mpeg",
   "segundos": 1000.0,
   "fecha_pub": "2026-12-25T15:33:17+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-26",
+  "clave": "2026-12-26",
+  "titulo": "Verdiblanco al Día · 26/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 26/12/2026\n\n- El Málaga negocia con el Betis la cesión de Iker Losada hasta final de temporada. Todavía no hay nada oficial.\n- Antony no ha parado en Navidad: sigue con su recuperación individual de la lesión en el isquio derecho, sin plazo de vuelta.\n- Pellegrini pide para 2027 «grandes satisfacciones» en la felicitación del club.\n- Corrección: el jugador que se trata la rodilla con plasma es Laporte, del Athletic, no del Betis.\n- Nueve días para recibir al Alavés: enero arranca con tres partidos en una semana.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-26/verdiblanco-al-dia-2026-12-26.mp3",
+  "bytes": 4493941,
+  "tipo": "audio/mpeg",
+  "segundos": 280.8,
+  "fecha_pub": "2026-12-26T06:20:21+01:00"
  }
 ]
