@@ -1054,5 +1054,16 @@
   "tipo": "audio/mpeg",
   "segundos": 280.8,
   "fecha_pub": "2026-12-26T06:20:21+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-27",
+  "clave": "2026-12-27",
+  "titulo": "Verdiblanco al Día · 27/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 27/12/2026\n\n- El que puede ser el último mercado de Fajardo se presenta corto: la salida de Losada, como mucho algo con Fidalgo y un posible regalo para Pellegrini, Thiago Pitarch.\n- Se habla de que Losada ya ultima su cesión al Málaga, aunque todavía no hay nada oficial.\n- Desde Chile le piden una respuesta a Pellegrini, y el club sigue sin querer hablar de su renovación hasta febrero.\n- Ben Seghir, la alternativa que se guarda el club por si salen Riquelme o Abde; Bensebaini vuelve a sonar.\n- El Infantil B ha puesto rumbo a Gran Canaria para jugar el Torneo Internacional LaLiga FC Futures.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-27/verdiblanco-al-dia-2026-12-27.mp3",
+  "bytes": 6169539,
+  "tipo": "audio/mpeg",
+  "segundos": 385.5,
+  "fecha_pub": "2026-12-27T06:22:05+01:00"
  }
 ]
