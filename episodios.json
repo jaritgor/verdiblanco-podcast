@@ -1065,5 +1065,16 @@
   "tipo": "audio/mpeg",
   "segundos": 385.5,
   "fecha_pub": "2026-12-27T06:22:05+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-28",
+  "clave": "2026-12-28",
+  "titulo": "Verdiblanco al Día · 28/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 28/12/2026\n\n- El Infantil B le ganó ayer uno a cero a Las Palmas con un zapatazo de Lucas Bermúdez y hoy se juega el pase a cuartos del LaLiga FC Futures en un derbi contra el Sevilla.\n- Ladrón de Guevara, el secretario técnico y uno de los nombres para el relevo de Fajardo, ha explicado cómo trabaja el Betis en el mercado: adelantarse a las salidas.\n- Lo Celso cierra 2026 con 752 minutos jugados en todo el año. Se habla, sin confirmar, de que lo miran Boca, River y Rosario Central.\n- Antony sigue trabajando en vacaciones y todavía no hay fecha para su vuelta.\n- El Alavés llega con buena racha y, según Estadio Deportivo, quiere atar a Antonio Blanco.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-28/verdiblanco-al-dia-2026-12-28.mp3",
+  "bytes": 6017402,
+  "tipo": "audio/mpeg",
+  "segundos": 376.0,
+  "fecha_pub": "2026-12-28T06:25:43+01:00"
  }
 ]
