@@ -1076,5 +1076,16 @@
   "tipo": "audio/mpeg",
   "segundos": 376.0,
   "fecha_pub": "2026-12-28T06:25:43+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-29",
+  "clave": "2026-12-29",
+  "titulo": "Verdiblanco al Día · 29/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 29/12/2026\n\n- Ramón Alarcón hace balance de 2026: «Estamos en uno de los mejores momentos del Real Betis Balompié»\n- Según El Correo de Andalucía, el Betis negocia con Goldman Sachs un crédito de 400 millones para el nuevo Villamarín. El club elegirá en enero entre tres ofertas finalistas\n- El Infantil B gana el derbi y una tanda de penaltis ante el Espanyol, y hoy juega la semifinal del LaLiga FC Futures contra el PSG\n- El Alavés llega a La Cartuja con Ángel Pérez, que suma siete asistencias",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-29/verdiblanco-al-dia-2026-12-29.mp3",
+  "bytes": 6360128,
+  "tipo": "audio/mpeg",
+  "segundos": 397.4,
+  "fecha_pub": "2026-12-29T06:24:01+01:00"
  }
 ]
