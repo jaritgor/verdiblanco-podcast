@@ -1087,5 +1087,16 @@
   "tipo": "audio/mpeg",
   "segundos": 397.4,
   "fecha_pub": "2026-12-29T06:24:01+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-30",
+  "clave": "2026-12-30",
+  "titulo": "Verdiblanco al Día · 30/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 30/12/2026\n\n- El Infantil B gana LaLiga FC Futures: ayer eliminó al PSG en semifinales y ganó la final al Real Madrid por dos a cero.\n- Según Estadio Deportivo, hay mucho interés por Álvaro Fidalgo y la decisión depende del jugador. Se habla, sin confirmar, de Tigres y América.\n- El Alavés, que no pierde desde hace cinco partidos, volvió ayer a entrenar. Juega en La Cartuja dentro de cinco días.\n- El Betis-Deportivo de enero ya tiene hora: sábado 16, a las 18:30.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-30/verdiblanco-al-dia-2026-12-30.mp3",
+  "bytes": 5004687,
+  "tipo": "audio/mpeg",
+  "segundos": 312.7,
+  "fecha_pub": "2026-12-30T08:37:35+01:00"
  }
 ]
