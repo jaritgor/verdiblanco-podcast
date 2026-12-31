@@ -1098,5 +1098,16 @@
   "tipo": "audio/mpeg",
   "segundos": 312.7,
   "fecha_pub": "2026-12-30T08:37:35+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2026-12-31",
+  "clave": "2026-12-31",
+  "titulo": "Verdiblanco al Día · 31/12/2026",
+  "descripcion": "🎙️ Verdiblanco al Día · 31/12/2026\n\n- El Real Betis despide a José Cardo Romero, exjugador del club.\n- La plantilla vuelve a visitar el Hospital Virgen del Rocío para alegrar las fiestas a los ingresados.\n- ¿El Alavés es un coco para el Betis de Pellegrini? Con él, de los últimos cinco partidos solo hemos ganado uno.\n- Boyé y Mariano, los dos que más daño pueden hacer el lunes en La Cartuja.\n- Marc Bartra, cinco goles a los treinta y cinco años, es el nombre del día.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2026-12-31/verdiblanco-al-dia-2026-12-31.mp3",
+  "bytes": 5038959,
+  "tipo": "audio/mpeg",
+  "segundos": 314.9,
+  "fecha_pub": "2026-12-31T06:18:31+01:00"
  }
 ]
