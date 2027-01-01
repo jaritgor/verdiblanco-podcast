@@ -1109,5 +1109,16 @@
   "tipo": "audio/mpeg",
   "segundos": 314.9,
   "fecha_pub": "2026-12-31T06:18:31+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2027-01-01",
+  "clave": "2027-01-01",
+  "titulo": "Verdiblanco al Día · 01/01/2027",
+  "descripcion": "🎙️ Verdiblanco al Día · 01/01/2027\n\n- El vestuario despide 2026 con orgullo, pero la defensa es la tarea pendiente: veinticinco goles encajados en diecisiete jornadas, la peor cifra de las cuatro últimas temporadas a estas alturas.\n- El Alavés llega el lunes a La Cartuja. Fuera de casa saca menos de un punto por partido y esta Liga no ha ganado nunca cuando le marcan primero.\n- Debate: con tres partidos en siete días, ¿a Castalia con los titulares o con rotaciones?\n- Nelson Deossa, nombre del día: dos goles y una asistencia en sus últimos cuatro partidos.\n- En Nervión, el Sevilla acelera por Gorosabel para el lateral derecho.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2027-01-01/verdiblanco-al-dia-2027-01-01.mp3",
+  "bytes": 5153062,
+  "tipo": "audio/mpeg",
+  "segundos": 322.0,
+  "fecha_pub": "2027-01-01T06:19:14+01:00"
  }
 ]
