@@ -1120,5 +1120,16 @@
   "tipo": "audio/mpeg",
   "segundos": 322.0,
   "fecha_pub": "2027-01-01T06:19:14+01:00"
+ },
+ {
+  "guid": "jaritgor/verdiblanco-podcast#2027-01-02",
+  "clave": "2027-01-02",
+  "titulo": "Verdiblanco al Día · 02/01/2027",
+  "descripcion": "🎙️ Verdiblanco al Día · 02/01/2027\n\n- El Almería se adelanta por Iker Losada y en el Betis esperan pronto una oferta formal, según Diario de Sevilla.\n- Parte para el lunes: Antony es baja, y Ceballos y Lo Celso son duda.\n- El Alavés llega lanzado, pero sin Rebbach, uno de sus fijos, que está sancionado.\n- Debate: ¿hace falta un defensa en enero o hay que confiar en los que ya están?\n- Betis-Alavés, el lunes a las nueve de la noche en La Cartuja.",
+  "url": "https://github.com/jaritgor/verdiblanco-podcast/releases/download/ep-2027-01-02/verdiblanco-al-dia-2027-01-02.mp3",
+  "bytes": 5061529,
+  "tipo": "audio/mpeg",
+  "segundos": 316.3,
+  "fecha_pub": "2027-01-02T06:23:25+01:00"
  }
 ]
